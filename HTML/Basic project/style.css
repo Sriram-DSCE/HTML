@@ -1,0 +1,43 @@
+body{
+    background-color: rgb(53, 52, 52);
+    color: white;
+    font-family: Arial;
+}
+a{
+    color: white;
+    text-decoration: none;
+}
+ul{
+    padding: 0%;
+}
+#container{
+    background-color: black;
+    width: 900px;
+    margin: 30px auto;
+    overflow: hidden;
+    padding: 10px;
+}
+#nav{
+    height: 40px;
+    background-color: gray;
+}
+#nav ul{
+    padding-top: 10px;
+    padding-left: 8px;
+}
+#nav li{
+    list-style: none;
+    float: left;
+    padding-right: 15px;
+}
+#nav .active{
+    font: bold;
+    color: black;
+}
+#main{
+    float: left;
+}
+#sidebar{
+    float: left;
+}
+

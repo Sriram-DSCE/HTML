@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Video & Audio</title>
+        <style>
+            body{
+                background-color: rgb(178, 168, 168);
+            }
+            #vdo{
+                width: 300px;
+                margin-left: 40%;
+                background-color: rgb(107, 83, 83);
+            }
+            #container h1{
+                text-align: center;
+                background-color: rgb(63, 68, 72);
+                color: white;
+                padding: 10px;
+            }
+            .btn2{
+                margin-right: 0%;
+            }
+
+        </style>
+    </head>
+    <body>
+        <div id="container">
+            <h1>Nature Video</h1>
+            <video id="vdo" src="D:\Images\Snapchat-2097960692.mp4" controls>
+                Your browser does not support Video
+            </video>
+            <h1>Audio</h1>
+            <audio id="ado" src="C:\Users\srira\Music\town-10169.mp3" controls>
+                Your browser does not support audio
+            </audio>
+            
+            <button  onclick="document.getElementById('ado').play()">Play</button>
+            <button  onclick="document.getElementById('ado').pause()">Pause</button>
+    </div>
+    </body>
+</html>

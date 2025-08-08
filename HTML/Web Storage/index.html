@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Web Storage</title>
+    <style>
+        #frm {
+            border: 3px black solid;
+            width: 300px;
+            text-align: center;
+            padding: 20px;
+            margin-left: 40%;
+        }
+        h1 {
+            text-align: center;
+        }
+        #container {
+            margin-top: 13%;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <h1>Simple Form</h1>
+        <form id="frm">
+            <label for="T1">Enter your name:</label>
+            <input type="text" name="T1" id="T1">
+            <br><br>
+            <label for="T2">Enter your age:</label>
+            <input type="number" name="T2" id="T2">
+            <br><br>
+            <button type="button" onclick="saveMe()">Save</button>
+            <button type="button" onclick="showMe()">Show</button>
+        </form>
+    </div>
+    <script>
+        function saveMe() {
+            const name = document.getElementById("T1").value;
+            const age = document.getElementById("T2").value;
+            localStorage.setItem("T1", name);
+            localStorage.setItem("T2", age);
+            alert("Data Saved!");
+        }
+
+        function showMe() {
+            const name = localStorage.getItem("T1");
+            const age = localStorage.getItem("T2");
+            alert("Name: " + name + "\nAge: " + age);
+        }
+    </script>
+</body>
+</html>

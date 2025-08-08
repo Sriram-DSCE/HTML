@@ -1,0 +1,61 @@
+body{
+    background-color: rgb(78, 77, 77);
+    color: white;
+    font-family: Arial;
+}
+a{
+    text-decoration: none;
+    color: white;
+}
+ul{
+    padding: 0px;
+}
+#container{
+    background: black;
+    width: 980px;
+    overflow: hidden;
+    margin: 30px auto;
+    padding: 10px;   
+}
+nav{
+    background: gray;
+    height: 40px;
+}
+nav ul{
+     padding-top: 13px;
+     padding-left: 10px;
+}
+nav li{
+    list-style-type: none;
+    float: left;
+    padding-right: 40px;
+
+}
+main{
+    float: left;
+    width: 60%;
+}
+aside{
+    float: right;
+    width: 30%;
+    background-color: gray;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    padding: 10px;
+}
+#clear{
+    clear: both;
+}
+footer{
+    background-color: gray;
+    height: 60px;
+    text-align: center;
+    padding-top: 15px;
+}
+#image{
+    float: right;
+    width: 30%;
+    margin-top: 20px;
+    margin-right: 10px;
+}
+

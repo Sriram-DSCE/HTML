@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Pseudo-class Examples</title>
+    <style>
+        a:hover {
+            color: rgba(0, 221, 255, 0.886);
+            text-decoration: underline;
+            font-weight: bold;
+        }
+        a:active{
+            font-weight: bolder;
+            color: green;
+        }
+
+        input:focus {
+            border: 2.5px solid rgb(0, 0, 0);
+            outline: none;
+            
+        }
+        li:first-child {
+            color: green;
+            font-weight: bold;
+        }
+
+        li:last-child {
+            color: orange;
+            font-style: italic;
+        }
+
+        li:nth-child(2) {
+            color: blue;
+        }
+
+        input:disabled {
+            background-color: lightgray;
+            color: darkgray;
+        }
+
+        input:checked+label {
+            color: rgb(255, 6, 6);
+            font-weight: bold;
+        }
+        button:active {
+            background-color: rgb(25, 0, 255);
+        }
+    </style>
+</head>
+<body>
+    <h1>Pseudo-class Examples</h1>
+    <h3>This is the link:</h3>
+    <a href="#">Checkout this link</a>
+    <br><br>
+    <label>Enter anything:</label>
+    <input type="text" placeholder="Enter">
+    <br><br>
+    <button>Click</button>
+
+    <h3>Pseudo Child class:</h3>
+    <ul>
+        <li>First item</li>
+        <li>Second item</li>
+        <li>Third item </li>
+    </ul>
+    <br>
+    <label>You can't edit this:</label>
+    <input type="text" value="disabled" disabled>
+    <br><br>
+    <label>Select Your Hobby:</label>
+    <div>
+        <input type="checkbox" id="hobby1">
+        <label for="hobby1">Playing</label>
+    </div>
+    <div>
+        <input type="checkbox" id="hobby2">
+        <label for="hobby2">Coding</label>
+    </div>
+    <div>
+        <input type="checkbox" id="hobby3">
+        <label for="hobby3">Scrolling the reels</label>
+    </div>
+    <div>
+        <input type="checkbox" id="hobby4">
+        <label for="hobby4">Riding</label>
+    </div>
+    <br><br>
+</body>
+</html>

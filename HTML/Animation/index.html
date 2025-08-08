@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Animation</title>
+        <style>
+            body{
+                display: flex;
+                justify-content: center;
+            }
+            #box{
+                width: 600px;
+                height: 300px;
+                border: 10px brown solid;
+                margin-top: 100px;
+            }
+            #ball{
+                width: 40px;
+                height: 40px;
+                background-color: yellow;
+                border: 1px black solid;
+                border-radius: 50%;
+                position: relative;
+                animation-name: ballmoving;
+                animation-duration: 5s;
+            }
+            @keyframes ballmoving{
+                0% {background-color:yellow;right:0px;top:0px}
+                25% {background-color:red; right: 150px;top:260px}
+                50% {background-color:blue;right:260px;top:0px}
+                75% {background-color:green;right:400px;top:260px}
+                100% {background-color:yellow;right:560px;top:0px}
+            }
+            h1{
+                text-align: center;
+                color: blue;
+            }
+        </style>
+    </head>
+    <body>
+        <h1>Ball moving</h1>
+        <div id="box">
+            <div id="ball"></div>
+        </div>
+    </body>
+</html>

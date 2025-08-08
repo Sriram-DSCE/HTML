@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Dropdown Menu</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        .list {
+            display: flex;
+            justify-content: center;
+            width: 650px;
+            height: 48px;
+            background-color: gray;
+            margin: 60px auto;
+            position: relative;
+        }
+
+        .list li {
+            list-style: none;
+            position: relative;
+            padding: 10px 20px;
+        }
+
+        a {
+            color: black;
+            text-decoration: none;
+            font-size: 1.2em;
+        }
+
+        a:hover {
+            color: skyblue;
+        }
+
+        /* Dropdown Styling */
+        .courses, .services, .web {
+            display: none;
+            position: absolute;
+            top: 100%;
+            left: 0;
+            background-color: gray;
+            width: 180px;
+        }
+
+        .courses li, .services li, .web li {
+            width: 100%;
+            text-align: left;
+            padding: 10px;
+        }
+
+        .list li:hover > .courses,
+        .list li:hover > .services,
+        .web:hover {
+            display: block;
+        }
+
+        .web {
+            top: 0;
+            left: 100%;
+        }
+
+        .courses li:hover .web {
+            display: block;
+        }
+    </style>
+</head>
+<body>
+    <div id="container">
+        <ul class="list">
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Courses</a>
+                <ul class="courses">
+                    <li><a href="#">Software Developer</a></li>
+                    <li><a href="#">Web Developer</a>
+                        <ul class="web">
+                            <li><a href="#">HTML</a></li>
+                            <li><a href="#">CSS</a></li>
+                            <li><a href="#">JavaScript</a></li>
+                        </ul>
+                    </li>
+                    <li><a href="#">Python Developer</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Services</a>
+                <ul class="services">
+                    <li><a href="#">Job Online</a></li>
+                    <li><a href="#">Job in Chennai</a></li>
+                    <li><a href="#">Job in Bangalore</a></li>
+                </ul>
+            </li>
+            <li><a href="#">Explore</a></li>
+        </ul>
+    </div>
+</body>
+</html>
